@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.15.0](https://github.com/mctlhq/seerrsense/compare/1.14.4...1.15.0) (2026-12-03)
+
+
+### Features
+
+* **seo:** align SeerrSense home title and metadata with Seerr MCP ([e21f2b4](https://github.com/mctlhq/seerrsense/commit/e21f2b4cc771e33a181bea1f7066f31185156d5b))
+* **seo:** align SeerrSense home title and metadata with Seerr MCP ([423760d](https://github.com/mctlhq/seerrsense/commit/423760d81447784364bede421b5dde56de9f9a51))
+
 ## [1.14.4](https://github.com/mctlhq/seerrsense/compare/1.14.3...1.14.4) (2026-11-18)
 
 
